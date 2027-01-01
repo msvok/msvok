@@ -1,16 +1,27 @@
-## Hi there 👋
+# Moin, ich bin ms vok 🌊
 
-<!--
-**msvok/msvok** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Zuhause in **Bad Zwischenahn**, meistens am **Zwischenahner Meer**, immer mit Leuten.
 
-Here are some ideas to get you started:
+### Was du hier findest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Code, Ideen und Sachen, die beim Kaffee am Wasser entstanden sind.
+
+### Sprich mich an
+
+- 💬 Du hast eine Frage? Mach ein Issue auf. Es gibt keine dummen Fragen.
+- 🤝 Du willst mitmachen? Schick einen Pull Request, auch deinen allerersten.
+- ☕ Du bist in der Nähe? Komm ans Meer, Platz ist immer.
+
+> Allein programmiert man schneller, zusammen macht es mehr Spaß.
+
+📍 Bad Zwischenahn, Ammerland
+
+Topics
+
+profile, readme, bad-zwischenahn, zwischenahner-meer, ammerland
+
+Anlegen
+1. Öffne als msvok https://github.com/new
+2. Trag Name und Beschreibung ein, wähl „Public“, setz den Haken bei der README und klick auf „Create repository“.
+3. Klick bei der README auf den Stift, ersetz den Inhalt durch den Text oben und klick auf „Commit changes“.
+4. Die Topics trägst du rechts bei „About“ über das Zahnrad ein.
