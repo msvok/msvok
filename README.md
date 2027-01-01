@@ -1,27 +1,25 @@
 # Moin, ich bin ms vok 🌊
 
-Zuhause in **Bad Zwischenahn**, meistens am **Zwischenahner Meer**, immer mit Leuten.
+Ich entwickle Software in Bad Zwischenahn, am Zwischenahner Meer.
 
-### Was du hier findest
+Mich interessiert weniger, was ein Programm alles kann, als ob man es versteht. Guter Code erklärt, warum er so ist, wie er ist. Und oft ist die beste Änderung die, nach der weniger dasteht als vorher.
 
-Code, Ideen und Sachen, die beim Kaffee am Wasser entstanden sind.
+### Woran ich mich halte
 
-### Sprich mich an
+- **Erst verstehen, dann bauen.** Die meisten Fehler entstehen, bevor die erste Zeile geschrieben ist.
+- **Einfach ist nicht leicht.** Eine einfache Lösung braucht meist mehr Zeit als eine komplizierte.
+- **Grenzen offen benennen.** Was ein Werkzeug nicht kann, gehört in die Beschreibung.
 
-- 💬 Du hast eine Frage? Mach ein Issue auf. Es gibt keine dummen Fragen.
-- 🤝 Du willst mitmachen? Schick einen Pull Request, auch deinen allerersten.
-- ☕ Du bist in der Nähe? Komm ans Meer, Platz ist immer.
+### Austausch
 
-> Allein programmiert man schneller, zusammen macht es mehr Spaß.
+Fragen, Widerspruch und Verbesserungen sind willkommen, am besten als Issue im jeweiligen Repository. Ein gut begründeter Einwand hilft mir mehr als Zustimmung.
 
-📍 Bad Zwischenahn, Ammerland
+Bad Zwischenahn, Ammerland
 
-Topics
+Beschreibung fürs Repo, passend dazu:
 
-profile, readme, bad-zwischenahn, zwischenahner-meer, ammerland
+Software aus Bad Zwischenahn. Verständlich, sparsam, durchdacht.
 
-Anlegen
-1. Öffne als msvok https://github.com/new
-2. Trag Name und Beschreibung ein, wähl „Public“, setz den Haken bei der README und klick auf „Create repository“.
-3. Klick bei der README auf den Stift, ersetz den Inhalt durch den Text oben und klick auf „Commit changes“.
-4. Die Topics trägst du rechts bei „About“ über das Zahnrad ein.
+Bio, falls sie auch ernster sein soll:
+
+Softwareentwicklung in Bad Zwischenahn, am Zwischenahner Meer. Ich mag Code, den man versteht.
